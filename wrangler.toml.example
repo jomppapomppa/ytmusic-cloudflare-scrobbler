@@ -1,0 +1,11 @@
+name = "ytmusic-cloudflare-scrobbler"
+main = "src/index.ts"
+compatibility_date = "2024-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[triggers]
+crons = ["*/5 * * * *"] # Every 5 minutes
+
+[[kv_namespaces]]
+binding = "YTMUSIC_KV"
+id = "<YOUR_KV_NAMESPACE_ID>"

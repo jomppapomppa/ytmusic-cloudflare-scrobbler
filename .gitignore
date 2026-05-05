@@ -1,0 +1,11 @@
+wrangler.toml
+.env
+.dev.vars
+
+# Dependencies
+node_modules/
+.wrangler/
+
+# Misc
+.DS_Store
+EOF
